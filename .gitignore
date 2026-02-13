@@ -1,0 +1,13 @@
+# Ignorar dependências do Angular
+node_modules/
+.angular/
+dist/
+
+# Ignorar arquivos de compilação do .NET
+bin/
+obj/
+
+# Ignorar arquivos de IDE
+.vs/
+.vscode/
+*.user

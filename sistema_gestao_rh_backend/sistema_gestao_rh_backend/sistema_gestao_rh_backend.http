@@ -1,0 +1,6 @@
+@sistema_gestao_rh_backend_HostAddress = http://localhost:5030
+
+GET {{sistema_gestao_rh_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
